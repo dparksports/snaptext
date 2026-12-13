@@ -138,9 +138,13 @@ the OCR half — one codebase, three platforms.
 - Searchable-PDF text overlay is Latin-only and line-approximate (selectable
   and searchable, not pixel-aligned); `.txt` output has no such limit.
 
-## 📄 License
-
-Released under the [Apache License 2.0](LICENSE).
+## Third-Party Components
 
 OCR by [RapidOCR](https://github.com/RapidAI/RapidOCR) (Apache-2.0) on
 [ONNX Runtime](https://onnxruntime.ai).
+
+---
+
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
