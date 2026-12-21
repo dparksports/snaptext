@@ -96,7 +96,8 @@ python -m venv .venv
 pip install .
 ```
 
-Pure pip wheels on all three OSes; OCR models download on first run.
+Pure pip wheels on all three OSes; the OCR models ship inside the wheels
+(bundled with RapidOCR), so nothing downloads at run time.
 PDFs that already have a text layer are read directly (no OCR, no loss);
 image-only PDFs, photos and screenshots get EXIF rotation and auto-contrast,
 then local OCR.
