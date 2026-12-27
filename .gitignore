@@ -4,6 +4,8 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+macos/.build/
+Snaptext.app/
 
 # local working data - never publish
 extracted_text/
