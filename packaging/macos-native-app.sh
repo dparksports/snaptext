@@ -19,6 +19,9 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$EXECUTABLE" "$APP/Contents/MacOS/Snaptext"
 chmod +x "$APP/Contents/MacOS/Snaptext"
+if [ -f "${ROOT_DIR}/macos/Resources/AppIcon.icns" ]; then
+  cp "${ROOT_DIR}/macos/Resources/AppIcon.icns" "$APP/Contents/Resources/AppIcon.icns"
+fi
 
 cat > "$APP/Contents/Info.plist" <<EOF
 <?xml version="1.0" encoding="UTF-8"?>
@@ -27,6 +30,7 @@ cat > "$APP/Contents/Info.plist" <<EOF
 <plist version="1.0">
 <dict>
   <key>CFBundleExecutable</key> <string>Snaptext</string>
+  <key>CFBundleIconFile</key> <string>AppIcon</string>
   <key>CFBundleIdentifier</key> <string>io.github.dparksports.snaptext.macos</string>
   <key>CFBundleName</key> <string>Snaptext</string>
   <key>CFBundleDisplayName</key> <string>Snaptext</string>
